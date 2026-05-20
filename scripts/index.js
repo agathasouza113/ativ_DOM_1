@@ -1,5 +1,6 @@
 const caixaMagica = document.querySelector('#caixa-magica');
 const titulo = document.querySelector('#titulo');
+const principal = document.querySelector('#principal');
 
 //# -> id
 //. -> classe
@@ -7,14 +8,17 @@ const titulo = document.querySelector('#titulo');
 window.addEventListener('keydown', () => {
     if(event.key == 'r'){
         caixaMagica.style.backgroundColor = "#fb4242";
+        principal.style.color = "#fb4242"
     }
 
     if(event.key == 'b'){
         caixaMagica.style.backgroundColor ="#51a9fb";
+        principal.style.color = "#51a9fb"
     }
 
     if(event.key == 'g'){
         caixaMagica.style.backgroundColor ="#80f768";
+        principal.style.color = "#80f768"
     }
 
     if(event.key == 'Backspace'){
