@@ -11,6 +11,11 @@ window.addEventListener('keydown', () => {
         principal.style.color = "#fb4242"
     }
 
+    if(event.key == "m"){
+        caixaMagica.style.backgroundColor = "#9247f5"
+        principal.style.color = "#9247f5"
+    }
+
     if(event.key == 'b'){
         caixaMagica.style.backgroundColor ="#51a9fb";
         principal.style.color = "#51a9fb"
